@@ -8,6 +8,15 @@ For detailed roadmap status, database schemas, and complete REST API documentati
 
 ---
 
+## Download Android App (APK)
+
+- **Direct APK Download**: [Download `macromate-ai.apk` (Latest Release)](https://github.com/shauryaadi99/MacrosMate-AI/releases/latest/download/macromate-ai.apk)
+- **All Releases**: [GitHub Releases](https://github.com/shauryaadi99/MacrosMate-AI/releases)
+
+*(Built automatically via GitHub Actions on [`build-android-apk.yml`](./.github/workflows/build-android-apk.yml).)*
+
+---
+
 ## Features
 
 - **AI Food Scanner (`/scanner`)**: Capture photos with your camera, upload food images (via Cloudinary), enter meal descriptions, or combine both. Supports multi-item recognition (including Indian thalis and home-cooked meals), clarification questions, approximate-estimate disclaimers, and an editable meal confirmation screen before saving.
