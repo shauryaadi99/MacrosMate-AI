@@ -235,8 +235,9 @@ export default function LandingPage() {
         </section>
       </main>
 
-      <footer className="border-t border-border/70 py-6 text-center text-xs text-muted-foreground">
-        MacroMate AI • Eat smart. Track better. Get stronger.
+      <footer className="border-t border-border/70 py-6 text-center text-xs text-muted-foreground space-y-1">
+        <p>MacroMate AI • Eat smart. Track better. Get stronger.</p>
+        <p className="text-foreground/80 font-medium">Built with ❤️ by Shaurya</p>
       </footer>
     </div>
   );

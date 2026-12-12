@@ -115,6 +115,9 @@ export function AppShell({
             <LogOut className="h-4 w-4" />
             Sign Out
           </Button>
+          <p className="text-[11px] text-center text-muted-foreground pt-1">
+            Built with ❤️ by Shaurya
+          </p>
         </div>
       </aside>
 

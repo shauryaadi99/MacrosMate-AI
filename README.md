@@ -23,6 +23,7 @@ For detailed roadmap status, database schemas, and complete REST API documentati
 ## Tech Stack
 
 - **Frontend (`web/`)**: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Recharts, Lucide Icons
+- **Mobile (`mobile/`)**: React Native + Expo SDK 58, Expo Router, TypeScript, `expo-secure-store`, `expo-image-picker`, `expo-image-manipulator`, `expo-notifications`, `react-native-svg`
 - **Backend (`backend/`)**: Node.js, Express.js, Mongoose ODM, Zod, JWT (`jsonwebtoken`), `bcryptjs`, AES-256-GCM (`node:crypto`), Vitest
 - **Integrations**: Google Gemini API, Groq API, Cloudinary, MongoDB Atlas
 - **Deployment Target**: Vercel (Frontend + Serverless Functions)
@@ -91,13 +92,24 @@ npm run dev
 ```
 Open `http://localhost:3000`.
 
-### 4. Run Tests & Checks
+### 4. Run Mobile App (Expo Go)
+```bash
+cd mobile
+npm install
+npx expo start
+```
+Scan the QR code with **Expo Go** on Android or iOS (uses `EXPO_PUBLIC_API_URL` from `mobile/.env`).
+
+### 5. Run Tests & Checks
 ```bash
 # Backend unit tests
 cd backend && npm test
 
 # Web TypeScript check & production build
 cd web && npx tsc --noEmit && npm run build
+
+# Mobile TypeScript check
+cd mobile && npx tsc --noEmit
 ```
 
 ---

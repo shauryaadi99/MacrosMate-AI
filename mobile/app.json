@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "MacroMate AI",
+    "slug": "macromate-ai",
+    "scheme": "macromate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#09090b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.macromate.ai"
+    },
+    "android": {
+      "package": "com.macromate.ai",
+      "adaptiveIcon": {
+        "backgroundColor": "#09090b",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "MacroMate AI uses your camera to capture food photos for AI nutrition analysis.",
+          "photosPermission": "MacroMate AI accesses your photo library so you can upload meal photos."
+        }
+      ],
+      "expo-localization",
+      "expo-notifications",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow MacroMate AI to unlock your nutrition tracker with biometrics."
+        }
+      ]
+    ]
+  }
+}

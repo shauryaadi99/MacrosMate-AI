@@ -8,8 +8,8 @@ MacroMate AI is a full-stack, AI-powered fitness, nutrition, and health tracking
 
 ## Current Status
 
-- **Current Chapter:** CHAPTER 8 — Web Application Complete & Production Deployment Prepared
-- **Active Target:** Web Application (`web/`) + Shared Backend API (`backend/`) — Ready for future React Native + Expo (`mobile/`) integration
+- **Current Chapter:** MOBILE APP COMPLETE (Phases M1–M6) — Ready for Expo Go & EAS Build Testing
+- **Active Target:** `backend/` (Vercel) + `web/` (Vercel) + `mobile/` (React Native + Expo)
 
 ---
 
@@ -38,7 +38,16 @@ MacroMate AI is a full-stack, AI-powered fitness, nutrition, and health tracking
 - Data-grounded AI Nutrition Assistant (`/api/v1/ai/assistant`), AI Weekly Nutrition Report (`/api/v1/analytics/weekly-report`), Smart Meal Recommendations (`/api/v1/ai/meal-recommendations`), CSV Export & Meal Reminders
 
 ### Pending Features
-- React Native + Expo mobile app (to be built next against the exact same `/api/v1/*` backend APIs)
+- Live device QA in Expo Go + EAS Build APK/IPA generation
+
+### Completed Mobile App (`mobile/`)
+- Expo Router (`src/app/`) with `expo-secure-store` JWT persistence, `expo-localization` timezone detection, and dark/light theme provider
+- Auth & Onboarding (`/(auth)/login`, `/(auth)/register`, `/(auth)/onboarding`)
+- 5-Tab Navigation & Live Dashboard (`/(tabs)/index`)
+- Native Camera & Gallery AI Food Scanner + Editable Confirmation (`/(tabs)/scanner` using `expo-image-picker` & `expo-image-manipulator`)
+- Food Diary, Saved Templates & History Search (`/(tabs)/diary`)
+- Native SVG Analytics & AI Weekly Report (`/(tabs)/analytics`)
+- Fitness Tracking (`/(tabs)/fitness`), AI Nutrition Assistant (`/(tabs)/assistant`), and Settings with `expo-notifications` meal reminders (`/(tabs)/settings`)
 
 ### Known Bugs
 - None in verified unit tests or Next.js TypeScript compilation. Note: Full MongoDB integration tests (`npm run test:integration`) require network access to download the `mongodb-memory-server` binary on first run or a reachable `MONGODB_URI`.
