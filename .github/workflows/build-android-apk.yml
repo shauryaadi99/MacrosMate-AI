@@ -32,11 +32,10 @@ jobs:
           cache-dependency-path: mobile/package-lock.json
 
       - name: Setup JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
-          cache: 'gradle'
 
       - name: Install Mobile Dependencies
         working-directory: mobile
@@ -45,6 +44,12 @@ jobs:
       - name: Generate Native Android Project (Expo Prebuild)
         working-directory: mobile
         run: npx expo prebuild --platform android --clean
+
+      - name: Accept Android SDK Licenses
+        run: |
+          if [ -n "$ANDROID_HOME" ] && [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
+          fi
 
       - name: Grant Execute Permission to Gradle Wrapper
         working-directory: mobile
